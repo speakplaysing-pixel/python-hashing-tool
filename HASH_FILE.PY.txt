@@ -1,0 +1,11 @@
+# hash_file.py
+
+import hashlib
+
+filename = "example.txt"
+
+with open(filename, "rb") as f:
+    file_data = f.read()
+    sha256_hash = hashlib.sha256(file_data).hexdigest()
+
+print("SHA256:", sha256_hash)
